@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Everyday",
+    "slug": "everyday",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.student.everyday"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F2F4F8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png",
+      "name": "Everyday",
+      "shortName": "Everyday",
+      "display": "standalone",
+      "backgroundColor": "#F3F5F9",
+      "themeColor": "#007AFF"
+    }
+  }
+}
